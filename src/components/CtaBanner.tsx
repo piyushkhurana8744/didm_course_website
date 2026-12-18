@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Download } from 'lucide-react';
+import { Send, Download } from 'lucide-react';
 
 export default function CtaBanner() {
   return (
@@ -22,9 +22,9 @@ export default function CtaBanner() {
 
         {/* Right: Buttons */}
         <div className="flex flex-col sm:flex-row items-center gap-4 w-full lg:w-auto animate-zoom-in">
-          <a href="tel:9355835635" className="bg-[#fad400] hover:bg-yellow-400 text-[#0f172a] font-semibold py-3.5 px-7 rounded-xl shadow-xl flex items-center justify-center space-x-2 w-full sm:w-auto transition-all hover:-translate-y-0.5 active:scale-95 text-sm">
-            <Phone className="w-4 h-4 fill-current" />
-            <span className="uppercase tracking-widest text-[13px]">Call @9355835635</span>
+          <a href="#enquiry-form" className="bg-[#fad400] hover:bg-yellow-400 text-[#0f172a] font-semibold py-3.5 px-7 rounded-xl shadow-xl flex items-center justify-center space-x-2 w-full sm:w-auto transition-all hover:-translate-y-0.5 active:scale-95 text-sm">
+            <Send className="w-4 h-4" />
+            <span className="uppercase tracking-widest text-[13px]">Enquire Now</span>
           </a>
           
           <a href="#enquiry-form" className="bg-white hover:bg-slate-50 text-[#0f172a] font-semibold py-3.5 px-7 rounded-xl shadow-lg flex items-center justify-center space-x-3 w-full sm:w-auto transition-all hover:-translate-y-0.5 active:scale-95 text-sm">
